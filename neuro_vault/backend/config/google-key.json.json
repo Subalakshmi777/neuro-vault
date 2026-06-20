@@ -1,0 +1,13 @@
+{
+  "type": "service_account",
+  "project_id": "neuro-vault-ocr",
+  "private_key_id": "117788ba0d6fe38822532b99f8dd683634d2d55d",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvQIBADANBgkqhkiG9w0BAQEFAASCBKcwggSjAgEAAoIBAQC4J1EVC2os1iN1\nv2g1X274Rmc296lOYhE4vs3z+3By2/6b328no/n8/CQORySx/CBwNWNyemE9/c+c\nv6S8NCDhmrvFrp2ff2zCJifDTLd8nLaV8to8OX4Mdwmjmms0Omm4poBquQSrTb/7\n/UOX+gUqr5Mbaz3WFVpbGrqNUVy3D3oGPtlrSDp9epmS2qp87Gt0NBwg51grwVfG\nDX9gluX4l9l2EpXUfZCZtR1T4CndI/Xak0MhFxV4iJMbEr7xjLq0H0wzmo4fpl8I\njahgXKJQGbPZUjOAPGDMkfSRgu8Xc3NWk0slUVyqrqqk1e2cWy/XibR4lHCgsXDM\n1VUvB7UlAgMBAAECgf91AzEs2L6eaXLJXtYtvnYZ9qJJoGn0DwbiXQXWAe7HDQK7\nXeiYnO470fsXF3LkT/r3UZ/fHeQBf+/A/1pYPByokv69SDbfzMKj8EVT02tubXrs\nd2OJi6k27Rcy3ZaWQ9zpd4127W60wAfoFlrc4VZnHn5a7cmyPonWBHsv+y2ZIygW\n/stO28KKr3EKLWatD3ZR0KqI9OfyMgsw8AtGqtOXimnp0Kv0vWUWbuFjvAAFtIGp\n3xUBR7DOO4zp8aDDtbkAH3HA30cslxf9lYtb0f28Frl+kKOJfy3m/pPoGSW/iJrj\nP9qGYnK8IxJYXl4VN0NpQLiHbM/88xFt90lU/qECgYEA5NAQUivAUaVxa3+cmGM8\nehmpGNHR5bJARPEUiRVtvABqL+yuLNzG2wgB04WUfkk1h9Si6ghuz5/tvQ/Bn95t\nuwDR9h/+glJ/2tqK9kCOOu25pGWNSApfuBPJGReybKGsRXQFcZNnpHbgzJ27+Jox\nTuQ0sGU0VaLvVz993l7WkdMCgYEAzgjT9O9KbO93XsUnWBoCnEvxVJgSIVDzc0XJ\n50TLoB5rjhFs7pLejOwzVqzNrg8mQNpT5Vs8KWIrEAsQRMeSsPFyaBuBPhbM6hXc\nm6gmglBp1E4RTN+doUYmhywpFImwlzBsKJ0UQO6vvte4T5ObK4E1VTS4OUq5F+gK\ny9o9yicCgYEAhAEpOU62YCQTYBI6FIxDyqldLc12y45fl6aB02hCa5DNsiJYhddE\n/f4Ll61b8tNnh5p79oqw6yV38XfSm9ml8pnRh64Dlcnkqy0juFeb9pFJZXeU33fk\nqvz3KnvKWvOWwGbj8Rc6Vt6iaEmjtRO32Ky9XPq2C6W5cNtXUV/jaDMCgYEAjUKG\nOAecKoYgfKyFpiTnJ0v2IT7GJ2t+DsmJfXOwfI5+xX/zBLtTtKD5LfL6bd1bJ9nI\n7ZaY7/KrfatoMw/15jUUcIZzHSO6yL/Gaj5mcLA7buE7gU5Ln9gd8E15uOgSWAZO\nEaZozYAYpKr4Zi7Yk4JaE5o6uKUftGFWjZ+K/78CgYEAtzpui6EMLZ9av++V0qXA\nx1Rp4USOLRfl1a6ZKzRbt2Sdq6SsqMEdnqnG18sxmuW2/RfbclIWqX8pIj8Oy8o4\n6FtEfxbSDjI5JWq13NVSCh9f8PA1TuHNjqatJch1Id9ML8vQhXxN7/1AfQnPnUdC\nRpOqMfrnAXBdqs9KX+9swyY=\n-----END PRIVATE KEY-----\n",
+  "client_email": "ocr-service@neuro-vault-ocr.iam.gserviceaccount.com",
+  "client_id": "112694642385143114930",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/ocr-service%40neuro-vault-ocr.iam.gserviceaccount.com",
+  "universe_domain": "googleapis.com"
+}
